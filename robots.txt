@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://securitydfaaa20.github.io/sitemap.xml
